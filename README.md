@@ -28,6 +28,7 @@ python bab01/skill2_tiga_model.py
 | `bab06/` | Bab 6 · YOLO dari Masa ke Masa: sejarah keluarga YOLO, adu enam versi nano |
 | `bab07/` | Bab 7 · Pinjam Tangan Orang Lain Dulu: dataset HaGRID, tiga gestur, bagi train/val/test per orang, label YOLO, `data.yaml` |
 | `bab08/` | Bab 8 · Ngajarin Model di Colab: training YOLO26n di GPU T4, epoch, transfer learning, grafik loss dan mAP |
+| `bab09/` | Bab 9 · Kok Kepalan Dikira Dua Jari?: precision, recall, mAP, confusion matrix, nyari foto yang salah ditebak |
 | `DAFTAR_PUSTAKA.md` | Daftar pustaka seluruh buku |
 
 ## Versi yang dipakai
