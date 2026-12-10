@@ -13,3 +13,12 @@ __pycache__/
 .DS_Store
 # naskah buku cuma disimpan lokal, ga ikut ke GitHub
 naskah/
+# hasil jalanin script bab 7-9
+data/
+hagrid/
+hagrid.zip
+latih/
+uji/
+empat.jpg
+cek_label.jpg
+grafik_training.png

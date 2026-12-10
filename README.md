@@ -27,6 +27,7 @@ python bab01/skill2_tiga_model.py
 | `bab05/` | Bab 5 · Sekali Lihat Langsung Tahu: grid, 8400 tebakan, anchor-free, skor kelas, peta keyakinan |
 | `bab06/` | Bab 6 · YOLO dari Masa ke Masa: sejarah keluarga YOLO, adu enam versi nano |
 | `bab07/` | Bab 7 · Pinjam Tangan Orang Lain Dulu: dataset HaGRID, tiga gestur, bagi train/val/test per orang, label YOLO, `data.yaml` |
+| `bab08/` | Bab 8 · Ngajarin Model di Colab: training YOLO26n di GPU T4, epoch, transfer learning, grafik loss dan mAP |
 | `DAFTAR_PUSTAKA.md` | Daftar pustaka seluruh buku |
 
 ## Versi yang dipakai
