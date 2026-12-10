@@ -1,0 +1,15 @@
+# bobot model diunduh otomatis
+*.pt
+runs/
+# hasil praktikum
+gestures.png
+kepalan.jpg
+telapak.jpg
+dua_jari.jpg
+hasil_*.jpg
+bus.jpg
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# naskah buku cuma disimpan lokal, ga ikut ke GitHub
+naskah/
